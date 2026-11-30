@@ -674,7 +674,7 @@
      <h3 data-t="about.q10">Is STAROT in Portuguese?</h3><p data-t="about.a10">Yes. The whole site is available in English and in Brazilian Portuguese at starot.one/pt/.</p>
      <p data-t="about.affil">STAROT at starot.one is an independent free web app by Miguel Ferraz Guedes. It is not affiliated with the Starot AI astrology app (starot.ai / NOONWAKE).</p>
     </section>
-    <footer class="legal"><a class="terms-link" id="termsLink" href="terms.html" data-t="legal.terms" hidden>Terms &amp; privacy</a><i class="terms-link" hidden></i><button class="linkish" style="margin:0" data-share data-t="legal.share">Share the observatory</button><i></i><span data-t="legal.ent">For reflection &amp; entertainment</span><i class="free-note" hidden></i><span class="free-note" id="freeNote" hidden></span></footer>
+    <footer class="legal"><a class="terms-link" id="termsLink" href="/terms.html" data-t="legal.terms" hidden>Terms &amp; privacy</a><i class="terms-link" hidden></i><button class="linkish" style="margin:0" data-share data-t="legal.share">Share the observatory</button><i></i><span data-t="legal.ent">For reflection &amp; entertainment</span><i class="free-note" hidden></i><span class="free-note" id="freeNote" hidden></span></footer>
   </div>
 
   <!-- ── tarot ── -->
@@ -831,7 +831,7 @@
     <button class="deal-btn gold" id="unlockGo" data-t="unlockGo">↓ &nbsp;Get my tattoo files</button>
     <span id="unlockNote"></span>
     <span class="trust" data-t="trust">Secure checkout by Stripe · card · Apple Pay · Google Pay · MB WAY<br>
-      Your birth details and your four numbers travel with the payment so your link can reopen the sheet — your name never does · <a href="terms.html" target="_blank">Terms</a></span>
+      Your birth details and your four numbers travel with the payment so your link can reopen the sheet — your name never does · <a href="/terms.html" target="_blank">Terms</a></span>
   </div>
 </div>
 
@@ -870,7 +870,7 @@
 
 <script>
 /* ═══ CONFIG — the only lines you need to edit (see docs/LAUNCH.md) ═══ */
-const MEDIA_V="37";   /* bump when a gallery or example image changes, so browsers fetch the new one */
+const MEDIA_V="38";   /* bump when a gallery or example image changes, so browsers fetch the new one */
 const mv=u=>u+(u.includes("?")?"&":"?")+"v="+MEDIA_V;
 /* browsers may keep this page for ten minutes after a deploy: ask for version.txt (never cached) and
    reload once if this copy is older */
@@ -1020,7 +1020,7 @@ const UI_PT={
   'get.files':'<b>Duas folhas de flash prontas para imprimir</b> com todos eles, e cada desenho em SVG vetorial e PNG de 4000 px para o seu tatuador',
   'price.note':'Um pagamento só<br>seus para sempre',
   'unlockGo':'↓ &nbsp;Quero os meus arquivos','st.buy':'↓ &nbsp;Quero os meus arquivos',
-  'trust':'Pagamento seguro pela Stripe · cartão · Apple Pay · Google Pay<br>Os dados do seu nascimento e os seus quatro números vão junto com o pagamento, para que o seu link possa reabrir a folha — o seu nome nunca vai · <a href="termos.html" target="_blank">Termos</a>',
+  'trust':'Pagamento seguro pela Stripe · cartão · Apple Pay · Google Pay<br>Os dados do seu nascimento e os seus quatro números vão junto com o pagamento, para que o seu link possa reabrir a folha — o seu nome nunca vai · <a href="/termos.html" target="_blank">Termos</a>',
   'st.label':'Pronto para tatuagem','st.svg':'↓ &nbsp;SVG · vetorial','st.png':'↓ &nbsp;PNG · 4000 px',
   'ex.label':'A folha de flash','ex.h':'As suas leituras, na pele',
   'ex.sheet':'Exemplos de folhas de flash: nove desenhos de um mapa e um nome, prontos para imprimir.',
@@ -1710,7 +1710,7 @@ document.querySelectorAll('.lang').forEach(b=>{
 });
 /* terms only matter once something is for sale */
 document.querySelectorAll('.terms-link').forEach(el=>el.hidden=false);
-if(PT)$('termsLink').href='termos.html';
+if(PT)$('termsLink').href='/termos.html';
 let mode='tarot', view=-1, reading=false;
 
 let toastT;
