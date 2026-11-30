@@ -870,7 +870,7 @@
 
 <script>
 /* ═══ CONFIG — the only lines you need to edit (see docs/LAUNCH.md) ═══ */
-const MEDIA_V="38";   /* bump when a gallery or example image changes, so browsers fetch the new one */
+const MEDIA_V="39";   /* bump when a gallery or example image changes, so browsers fetch the new one */
 const mv=u=>u+(u.includes("?")?"&":"?")+"v="+MEDIA_V;
 /* browsers may keep this page for ten minutes after a deploy: ask for version.txt (never cached) and
    reload once if this copy is older */
@@ -882,7 +882,7 @@ const CONFIG={
   price:"€5",       // the tattoo flash — shown on the page; the amount charged lives in the worker (PRICE_CENTS)
   donationUrl:"",   // pay-what-you-want link for the offering bowl (Stripe payment link, Ko-fi…)
   freeUntil:"2027-01-15",   // shown as "Free until …" while payApi is empty; the paywall stays manual
-  goatcounter:"",   // e.g. "starot" for https://starot.goatcounter.com — empty = no analytics
+  goatcounter:"starot", // https://starot.goatcounter.com — empty = no analytics
   /* photos/videos of the designs on skin (docs/MEDIA.md), e.g.
      {src:"media/gallery/wheel-forearm.jpg", caption:"Natal wheel · forearm", captionPt:"Roda natal · antebraço", concept:true}
      or {video:"media/gallery/sun-wrist.mp4", poster:"media/gallery/sun-wrist.jpg", caption:"…", concept:true}
