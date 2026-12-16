@@ -24,10 +24,44 @@ sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" conten
 sub(r'<meta name="twitter:title" content="[^"]*">', '<meta name="twitter:title" content="STAROT · Tarot, mapa astral e flash de tatuagem grátis">')
 sub(r'<meta name="twitter:description" content="[^"]*">', '<meta name="twitter:description" content="A sua leitura, desenhada em pó de estrelas, transformada em nove desenhos de flash de tatuagem.">')
 # the intro/FAQ in Portuguese in the served HTML, so crawlers see it without JS
-pt = dict(re.findall(r"'(about\.[a-z0-9]+)':'([^']*)'", s))
-for k, v in pt.items():
-    s, n = re.subn(r'(data-t="%s">)[^<]*(<)' % re.escape(k), lambda m: m.group(1) + v + m.group(2), s, count=1)
-    if n != 1: sys.exit(f"build-pt: {k} not found")
+# parse the UI_PT dictionary (the runtime i18n table) out of index.html
+m_ui = re.search(r"const UI_PT=\{(.*?)\n?\};", s, flags=re.S)
+if not m_ui: sys.exit("build-pt: UI_PT not found")
+UI = {}
+for k, v in re.findall(r"'([^']+)':'([^']*)'", m_ui.group(1)):
+    if k in UI: sys.exit(f"build-pt: duplicate UI_PT key {k}")
+    UI[k] = v
+if len(UI) != 125: sys.exit(f"build-pt: expected 125 UI_PT keys, parsed {len(UI)}")
+if re.sub(r"'[^']+':'[^']*'|[\s,]", "", m_ui.group(1)): sys.exit("build-pt: UI_PT has unparsed content")
+pt = {k: v for k, v in UI.items() if k.startswith("about.")}
+
+# bake every data-t element's inner HTML (source-text edit; nothing else is touched)
+def bake_t(m):
+    tag, key = m.group(2), m.group(3)
+    if key not in UI: sys.exit(f"build-pt: data-t key {key!r} missing from UI_PT")
+    if re.search(r"<%s[\s>/]" % tag, m.group(4), flags=re.I): sys.exit(f"build-pt: nested <{tag}> in data-t {key!r}")
+    return m.group(1) + UI[key] + m.group(5)
+s, n_t = re.subn(r'(<([a-zA-Z][a-zA-Z0-9]*)(?:\s[^<>]*?)?\sdata-t="([^"]*)"[^<>]*>)(.*?)(</\2>)',
+                 bake_t, s, flags=re.S)
+if n_t != 125: sys.exit(f"build-pt: expected 125 data-t elements, replaced {n_t}")
+# data-tp -> placeholder, data-ta -> alt
+def bake_attr(dattr, attr):
+    global s
+    def f(m):
+        tagtxt, key = m.group(0), m.group(1)
+        if key not in UI: sys.exit(f"build-pt: {dattr} key {key!r} missing from UI_PT")
+        val = UI[key].replace("&", "&amp;").replace('"', "&quot;")
+        tagtxt, n = re.subn(r'(\s%s=)"[^"]*"' % attr, lambda mm: mm.group(1) + '"' + val + '"', tagtxt, count=1)
+        if n != 1: sys.exit(f"build-pt: no {attr}= to replace on {dattr}={key!r}")
+        return tagtxt
+    s, n = re.subn(r'<[a-zA-Z][^<>]*?\s%s="([^"]*)"[^<>]*>' % dattr, f, s)
+    return n
+n_tp, n_ta = bake_attr("data-tp", "placeholder"), bake_attr("data-ta", "alt")
+if n_tp != 3 or n_ta != 2: sys.exit(f"build-pt: unexpected data-tp/data-ta counts {n_tp}/{n_ta}")
+# PT alt text for the social preview image (new translation of the EN alt)
+IMG_ALT = "Mapa astral STAROT e folha de flash de tatuagem"
+sub(r'<meta property="og:image:alt" content="[^"]*">', f'<meta property="og:image:alt" content="{IMG_ALT}">')
+sub(r'<meta name="twitter:image:alt" content="[^"]*">', f'<meta name="twitter:image:alt" content="{IMG_ALT}">')
 import json
 qs = sorted(int(k[7:]) for k in pt if re.fullmatch(r"about\.q\d+", k))
 faq_pt = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt-BR", "mainEntity": [
@@ -36,11 +70,7 @@ faq_pt = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "inLa
 s, n = re.subn(r'(<script type="application/ld\+json" id="faqLd">\n).*?(\n</script>)', lambda m: m.group(1) + faq_pt + m.group(2), s, count=1, flags=re.S)
 if n != 1: sys.exit("build-pt: faqLd not found")
 
-# bake menu.h1 (contains nested tags; about.* regex cannot handle it)
-s, n = re.subn(r'(<h1 data-t="menu\.h1">).*?(</h1>)',
-    lambda m: m.group(1) + 'Escolha o seu<br><em>instrumento.</em>' + m.group(2),
-    s, count=1, flags=re.S)
-if n != 1: sys.exit("build-pt: menu.h1 not found")
+if UI["menu.h1"] != 'Escolha o seu<br><em>instrumento.</em>': sys.exit("build-pt: menu.h1 changed in UI_PT")
 # PT-specific WebApplication JSON-LD
 webapp_pt = {
   "@context": "https://schema.org",

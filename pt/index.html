@@ -23,12 +23,12 @@
 <meta property="og:image" content="https://starot.one/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="STAROT star map and tattoo flash sheet">
+<meta property="og:image:alt" content="Mapa astral STAROT e folha de flash de tatuagem">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="STAROT · Tarot, mapa astral e flash de tatuagem grátis">
 <meta name="twitter:description" content="A sua leitura, desenhada em pó de estrelas, transformada em nove desenhos de flash de tatuagem.">
 <meta name="twitter:image" content="https://starot.one/og.jpg">
-<meta name="twitter:image:alt" content="STAROT star map and tattoo flash sheet">
+<meta name="twitter:image:alt" content="Mapa astral STAROT e folha de flash de tatuagem">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -607,12 +607,12 @@
 <header>
   <button class="brand" id="brand"><i></i>STAROT</button>
   <div class="head-right">
-    <span class="label" data-t="obs">Observatory of Fates</span><span class="sep"></span>
-    <span class="label nav" data-go="tarot" data-t="nav.tarot">Tarot</span><span class="sep"></span>
-    <span class="label nav" data-go="astro" data-t="nav.astro">Astral map</span><span class="sep"></span>
-    <span class="label nav" data-go="num" data-t="nav.num">Numerology</span><span class="sep"></span>
-    <span class="label nav" data-go="maya" data-t="nav.maya">Maya</span><span class="sep"></span>
-    <span class="label nav" data-go="ink" data-t="nav.ink">Tattoos</span><span class="sep"></span>
+    <span class="label" data-t="obs">Observatório dos Destinos</span><span class="sep"></span>
+    <span class="label nav" data-go="tarot" data-t="nav.tarot">Tarô</span><span class="sep"></span>
+    <span class="label nav" data-go="astro" data-t="nav.astro">Mapa astral</span><span class="sep"></span>
+    <span class="label nav" data-go="num" data-t="nav.num">Numerologia</span><span class="sep"></span>
+    <span class="label nav" data-go="maya" data-t="nav.maya">Maia</span><span class="sep"></span>
+    <span class="label nav" data-go="ink" data-t="nav.ink">Tatuagens</span><span class="sep"></span>
     <span class="count" id="counter"></span><span class="sep"></span>
     <button class="label nav lang" id="langBtn" aria-label="Português">PT</button>
   </div>
@@ -623,41 +623,40 @@
 
   <!-- ── the hall: choose an instrument ── -->
   <div class="section on" id="menu">
-    <span class="label" data-t="obs">Observatory of Fates</span>
+    <span class="label" data-t="obs">Observatório dos Destinos</span>
     <h1 data-t="menu.h1">Escolha o seu<br><em>instrumento.</em></h1>
-    <p data-t="menu.p">Four ways of asking the dark — free, and computed with real astronomy and the classical tables.
-       Each answer is drawn in stardust, and the ones that ring true can be worn as tattoos.</p>
+    <p data-t="menu.p">Quatro maneiras de perguntar ao escuro — grátis, e calculadas com astronomia de verdade e as tabelas clássicas. Cada resposta é desenhada em poeira de estrelas, e as que soarem verdadeiras podem virar tatuagem.</p>
     <div class="doors">
       <button class="door" data-go="tarot">
         <span class="glyph">✦</span>
-        <div><h3 data-t="door.tarot.h">Tarot reading</h3><p data-t="door.tarot.p">Three arcana — past, present, future — dealt from the twenty-two.</p><span class="tag" data-t="free">Free</span></div>
-        <span class="label" data-t="door.tarot.l">The cards</span>
+        <div><h3 data-t="door.tarot.h">Leitura de tarô</h3><p data-t="door.tarot.p">Três arcanos — passado, presente, futuro — tirados dos vinte e dois.</p><span class="tag" data-t="free">Grátis</span></div>
+        <span class="label" data-t="door.tarot.l">As cartas</span>
       </button>
       <button class="door" data-go="astro">
         <span class="glyph">☉</span>
-        <div><h3 data-t="door.astro.h">Astral map</h3><p data-t="door.astro.p">The sky as it stood when you were born — planets, houses, the rising sign.</p><span class="tag" data-t="free">Free</span></div>
-        <span class="label" data-t="door.astro.l">The wheel</span>
+        <div><h3 data-t="door.astro.h">Mapa astral</h3><p data-t="door.astro.p">O céu como estava quando você nasceu — planetas, casas, o ascendente.</p><span class="tag" data-t="free">Grátis</span></div>
+        <span class="label" data-t="door.astro.l">A roda</span>
       </button>
       <button class="door" data-go="num">
         <span class="glyph">⁂</span>
-        <div><h3 data-t="door.num.h">Numerology</h3><p data-t="door.num.p">The numbers hidden in your name and your date — the path, the voice, the door.</p><span class="tag" data-t="free">Free</span></div>
-        <span class="label" data-t="door.num.l">The seal</span>
+        <div><h3 data-t="door.num.h">Numerologia</h3><p data-t="door.num.p">Os números escondidos no seu nome e na sua data — o caminho, a voz, a porta.</p><span class="tag" data-t="free">Grátis</span></div>
+        <span class="label" data-t="door.num.l">O selo</span>
       </button>
       <button class="door" data-go="maya">
         <span class="glyph" id="mayaDoorGlyph">◈</span>
-        <div><h3 data-t="door.maya.h">Mayan sign</h3><p data-t="door.maya.p">Your day in the sacred count of 260 — its sign, its tone, its cross.</p><span class="tag" data-t="free">Free</span></div>
-        <span class="label" data-t="door.maya.l">The count</span>
+        <div><h3 data-t="door.maya.h">Signo maia</h3><p data-t="door.maya.p">O seu dia na contagem sagrada de 260 — o seu signo, o seu tom, a sua cruz.</p><span class="tag" data-t="free">Grátis</span></div>
+        <span class="label" data-t="door.maya.l">A contagem</span>
       </button>
     </div>
     <section class="feature" aria-labelledby="featH">
       <div class="f-photos" id="featPhotos"></div>
       <div class="f-text">
-        <span class="label" data-t="feat.label">Your readings, worn</span>
-        <h2 id="featH" data-t="feat.h">Wear your <em>sky.</em></h2>
-        <p data-t="feat.p">Your wheel, your Sun and Rising signs, your numbers and your Maya signs, drawn as nine tattoo designs on two flash sheets.</p>
+        <span class="label" data-t="feat.label">As suas leituras, na pele</span>
+        <h2 id="featH" data-t="feat.h">Leve o seu céu <em>na pele.</em></h2>
+        <p data-t="feat.p">A sua roda, os seus signos de Sol e Ascendente, os seus números e os seus signos maias, desenhados como nove tatuagens em duas folhas de flash.</p>
         <div class="f-price" id="featPrice"></div>
         <div class="f-cta"><button class="deal-btn gold" data-go="ink" id="featGo">↓ &nbsp;Get my tattoo files</button>
-          <button class="linkish" data-examples data-t="ex.open">See the tattoos on skin</button></div>
+          <button class="linkish" data-examples data-t="ex.open">Ver as tatuagens na pele</button></div>
         <span class="f-sub" id="featSub"></span>
       </div>
     </section>
@@ -676,109 +675,100 @@
      <h3 data-t="about.q10">O STAROT está em português?</h3><p data-t="about.a10">Sim. O site inteiro está em inglês e em português do Brasil, em starot.one/pt/.</p>
      <p data-t="about.affil">O STAROT em starot.one é um app web gratuito e independente de Miguel Ferraz Guedes. Não tem afiliação com o app de astrologia Starot AI (starot.ai / NOONWAKE).</p>
     </section>
-    <footer class="legal"><a class="terms-link" id="termsLink" href="/terms.html" data-t="legal.terms" hidden>Terms &amp; privacy</a><i class="terms-link" hidden></i><button class="linkish" style="margin:0" data-share data-t="legal.share">Share the observatory</button><i></i><span data-t="legal.ent">For reflection &amp; entertainment</span><i class="free-note" hidden></i><span class="free-note" id="freeNote" hidden></span></footer>
+    <footer class="legal"><a class="terms-link" id="termsLink" href="/terms.html" data-t="legal.terms" hidden>Termos e privacidade</a><i class="terms-link" hidden></i><button class="linkish" style="margin:0" data-share data-t="legal.share">Compartilhar o observatório</button><i></i><span data-t="legal.ent">Para reflexão e entretenimento</span><i class="free-note" hidden></i><span class="free-note" id="freeNote" hidden></span></footer>
   </div>
 
   <!-- ── tarot ── -->
   <div class="section" id="tarotIntro">
     <div id="introMain">
-      <span class="label" data-t="tarot.label">A reading in stardust</span>
-      <h2 class="vh" data-t="tarot.h1">The cards are<br><em>constellations.</em></h2>
-      <p data-t="tarot.p">Ask your question in silence. Three arcana will be drawn from the
-         dark — past, present, future — each figure assembled from thousands
-         of stars that scatter at your touch, and remember.</p>
+      <span class="label" data-t="tarot.label">Uma leitura em poeira de estrelas</span>
+      <h2 class="vh" data-t="tarot.h1">As cartas são<br><em>constelações.</em></h2>
+      <p data-t="tarot.p">Faça a sua pergunta em silêncio. Três arcanos serão tirados do escuro — passado, presente, futuro — cada figura formada por milhares de estrelas que se espalham ao seu toque, e se lembram.</p>
       <div class="choice">
-        <button class="deal-btn" id="dealSelf" data-t="dealSelf">✦ &nbsp;A reading for myself</button>
-        <button class="deal-btn ghost" id="dealOther" data-t="dealOther">☾ &nbsp;For someone else</button>
+        <button class="deal-btn" id="dealSelf" data-t="dealSelf">✦ &nbsp;Uma leitura para mim</button>
+        <button class="deal-btn ghost" id="dealOther" data-t="dealOther">☾ &nbsp;Para outra pessoa</button>
       </div>
-      <button class="back" data-go="menu" data-t="back">← &nbsp;The observatory</button>
+      <button class="back" data-go="menu" data-t="back">← &nbsp;O observatório</button>
     </div>
     <div id="ritual">
-      <span class="label" data-t="ritual.label">Before the cards are drawn</span>
-      <p data-t="ritual.p">Hold them silently in your mind — their face, the weight of
-         their question. Let the noise settle. The stars can wait;
-         they have practice.<br><br>
-         <em>When they are clearly before you, deal.</em></p>
-      <button class="deal-btn" id="dealBtn2" data-t="dealBtn2">✦ &nbsp;Deal their spread&nbsp; ✦</button>
+      <span class="label" data-t="ritual.label">Antes de tirar as cartas</span>
+      <p data-t="ritual.p">Pense nessa pessoa em silêncio — o rosto dela, o peso da pergunta dela. Deixe o barulho assentar. As estrelas podem esperar; elas têm prática.<br><br><em>Quando ela estiver nítida diante de você, tire as cartas.</em></p>
+      <button class="deal-btn" id="dealBtn2" data-t="dealBtn2">✦ &nbsp;Tirar as cartas dela&nbsp; ✦</button>
     </div>
   </div>
 
   <!-- ── astral map ── -->
   <div class="section" id="astroIntro">
-    <span class="label astro-only" data-t="astro.label">The sky at the hour of your birth</span>
-    <h2 class="vh astro-only" data-t="astro.h1">Where were the<br><em>planets standing?</em></h2>
-    <p class="astro-only" data-t="astro.p">Give the observatory your date, your hour and the place you first breathed.
-       The stars will turn back to that night and draw the wheel.</p>
-    <span class="label ink-only" data-t="ink.label" hidden>Your readings, worn</span>
-    <h2 class="vh ink-only" data-t="ink.h1" hidden>Wear your<br><em>sky.</em></h2>
-    <p class="ink-only" data-t="ink.p" hidden>Nine tattoo designs drawn from your chart, your numbers and your Maya signs —
-       two print-ready flash sheets and the files for your tattoo artist.</p>
+    <span class="label astro-only" data-t="astro.label">O céu na hora do seu nascimento</span>
+    <h2 class="vh astro-only" data-t="astro.h1">Onde estavam<br><em>os planetas?</em></h2>
+    <p class="astro-only" data-t="astro.p">Conte ao observatório a sua data, a sua hora e o lugar onde você respirou pela primeira vez. As estrelas vão voltar àquela noite e desenhar a roda.</p>
+    <span class="label ink-only" data-t="ink.label" hidden>As suas leituras, na pele</span>
+    <h2 class="vh ink-only" data-t="ink.h1" hidden>Leve o seu céu<br><em>na pele.</em></h2>
+    <p class="ink-only" data-t="ink.p" hidden>Nove desenhos de tatuagem feitos a partir do seu mapa, dos seus números e dos seus signos maias — duas folhas de flash prontas para imprimir e os arquivos para o seu tatuador.</p>
     <div class="f-price ink-only" id="inkPrice" hidden></div>
     <div class="gallery ink-only" hidden></div>
     <div class="saved" id="savedMaps" hidden></div>
     <form class="form" id="astroForm" autocomplete="off" novalidate>
       <div class="frow ink-only" hidden>
-        <div class="field"><label for="iName" data-t="f.iname">Full name at birth — for your numbers</label><input class="wide" id="iName" type="text" placeholder="e.g. Maria Inês Soares Costa" data-tp="ph.name"></div>
+        <div class="field"><label for="iName" data-t="f.iname">Nome completo de nascimento — para os seus números</label><input class="wide" id="iName" type="text" placeholder="ex.: Maria Eduarda Souza Lima" data-tp="ph.name"></div>
       </div>
       <div class="frow" id="astroDate"></div>
       <div class="frow">
-        <div class="field"><label for="aHour" data-t="f.hour">Hour</label><input class="w2" id="aHour" type="number" min="0" max="23" placeholder="14"></div>
-        <div class="field"><label for="aMin" data-t="f.min">Minute</label><input class="w2" id="aMin" type="number" min="0" max="59" placeholder="30"></div>
-        <label class="check"><input type="checkbox" id="aNoTime"> <span data-t="f.notime">I don't know the hour</span></label>
+        <div class="field"><label for="aHour" data-t="f.hour">Hora</label><input class="w2" id="aHour" type="number" min="0" max="23" placeholder="14"></div>
+        <div class="field"><label for="aMin" data-t="f.min">Minuto</label><input class="w2" id="aMin" type="number" min="0" max="59" placeholder="30"></div>
+        <label class="check"><input type="checkbox" id="aNoTime"> <span data-t="f.notime">Não sei a hora</span></label>
       </div>
       <div class="frow">
         <div class="field citywrap">
-          <label for="aCity" data-t="f.place">Birthplace</label>
-          <input class="wide" id="aCity" type="text" placeholder="Begin typing a city…" data-tp="ph.city">
+          <label for="aCity" data-t="f.place">Cidade natal</label>
+          <input class="wide" id="aCity" type="text" placeholder="Comece a digitar uma cidade…" data-tp="ph.city">
           <div class="citylist" id="cityList"></div>
         </div>
       </div>
-      <label class="check" id="coordToggle"><input type="checkbox" id="aManual"> <span data-t="f.manual">My town isn't listed — enter coordinates</span></label>
+      <label class="check" id="coordToggle"><input type="checkbox" id="aManual"> <span data-t="f.manual">Minha cidade não está na lista — informar coordenadas</span></label>
       <div class="frow coords" id="coords">
         <div class="field"><label for="aLat">Latitude</label><input class="w4" id="aLat" type="number" step="0.0001" placeholder="38.72"></div>
         <div class="field"><label for="aLon">Longitude</label><input class="w4" id="aLon" type="number" step="0.0001" placeholder="-9.14"></div>
-        <div class="field"><label for="aTz" data-t="f.tz">Time zone</label><select id="aTz"></select></div>
+        <div class="field"><label for="aTz" data-t="f.tz">Fuso horário</label><select id="aTz"></select></div>
       </div>
       <div class="err" id="astroErr"></div>
-      <button class="deal-btn astro-only" type="submit" data-t="cast">☉ &nbsp;Cast the chart</button>
-      <button class="deal-btn gold ink-only" type="submit" data-t="inkGo" hidden>✒ &nbsp;Preview my tattoos — free</button>
-      <p class="privacy" data-t="privacy">Computed in your browser. Your name never leaves this page.</p>
-      <span class="label ink-only sc-label" data-t="sc.label" hidden>The designs on your sheets</span>
+      <button class="deal-btn astro-only" type="submit" data-t="cast">☉ &nbsp;Desenhar o mapa</button>
+      <button class="deal-btn gold ink-only" type="submit" data-t="inkGo" hidden>✒ &nbsp;Ver as minhas tatuagens — grátis</button>
+      <p class="privacy" data-t="privacy">Calculado no seu navegador. O seu nome nunca sai desta página.</p>
+      <span class="label ink-only sc-label" data-t="sc.label" hidden>Os desenhos das suas folhas</span>
       <div class="showcase ink-only" id="showcase" hidden></div>
-      <button class="linkish ink-only" data-examples hidden data-t="ex.open2">See an example flash sheet</button>
-      <button class="back" type="button" data-go="menu" data-t="back">← &nbsp;The observatory</button>
+      <button class="linkish ink-only" data-examples hidden data-t="ex.open2">Ver um exemplo de folha de flash</button>
+      <button class="back" type="button" data-go="menu" data-t="back">← &nbsp;O observatório</button>
     </form>
   </div>
 
   <!-- ── numerology ── -->
   <div class="section" id="numIntro">
-    <span class="label" data-t="num.label">The arithmetic of a life</span>
-    <h2 class="vh" data-t="num.h1">Every name is<br><em>a number.</em></h2>
-    <p data-t="num.p">Write the full name you were given at birth, and the date. The letters will be
-       weighed, the digits folded, and the seal of your path drawn in stars.</p>
+    <span class="label" data-t="num.label">A aritmética de uma vida</span>
+    <h2 class="vh" data-t="num.h1">Todo nome é<br><em>um número.</em></h2>
+    <p data-t="num.p">Escreva o nome completo que você recebeu ao nascer, e a data. As letras serão pesadas, os dígitos dobrados, e o selo do seu caminho desenhado em estrelas.</p>
     <form class="form" id="numForm" autocomplete="off" novalidate>
       <div class="frow">
-        <div class="field"><label for="nName" data-t="f.name">Full name at birth</label><input class="wide" id="nName" type="text" placeholder="e.g. Maria Inês Soares Costa" data-tp="ph.name"></div>
+        <div class="field"><label for="nName" data-t="f.name">Nome completo de nascimento</label><input class="wide" id="nName" type="text" placeholder="ex.: Maria Eduarda Souza Lima" data-tp="ph.name"></div>
       </div>
       <div class="frow" id="numDate"></div>
       <div class="err" id="numErr"></div>
-      <button class="deal-btn" type="submit" data-t="numGo">⁂ &nbsp;Read the numbers</button>
-      <button class="back" type="button" data-go="menu" data-t="back">← &nbsp;The observatory</button>
+      <button class="deal-btn" type="submit" data-t="numGo">⁂ &nbsp;Ler os números</button>
+      <button class="back" type="button" data-go="menu" data-t="back">← &nbsp;O observatório</button>
     </form>
   </div>
 
   <!-- ── maya ── -->
   <div class="section" id="mayaIntro">
-    <span class="label" data-t="maya.label">The count of days</span>
-    <h2 class="vh" data-t="maya.h1">Every day has<br><em>a face.</em></h2>
-    <p data-t="maya.p">The Maya count of 260 days gives every day a sign and a number. Give the observatory the day
-       you were born, and it will find yours — with its tone, its trecena and the four signs that frame it.</p>
+    <span class="label" data-t="maya.label">A contagem dos dias</span>
+    <h2 class="vh" data-t="maya.h1">Todo dia tem<br><em>um rosto.</em></h2>
+    <p data-t="maya.p">A contagem maia de 260 dias dá a cada dia um signo e um número. Diga ao observatório o dia em que você nasceu, e ele encontra o seu — com o tom, a trecena e os quatro signos que o emolduram.</p>
     <form class="form" id="mayaForm" autocomplete="off" novalidate>
       <div class="frow" id="mayaDate"></div>
       <div class="err" id="mayaErr"></div>
-      <button class="deal-btn" type="submit" data-t="mayaGo">◈ &nbsp;Find my day sign</button>
-      <p class="privacy" data-t="maya.note">Counted the K’iche’ way, as Maya daykeepers in Guatemala still count it.</p>
-      <button class="back" type="button" data-go="menu" data-t="back">← &nbsp;The observatory</button>
+      <button class="deal-btn" type="submit" data-t="mayaGo">◈ &nbsp;Encontrar o meu nawal</button>
+      <p class="privacy" data-t="maya.note">Contado à maneira k’iche’, como os guardiões dos dias maias da Guatemala ainda contam.</p>
+      <button class="back" type="button" data-go="menu" data-t="back">← &nbsp;O observatório</button>
     </form>
   </div>
 
@@ -789,8 +779,8 @@
   <h2 id="pName"></h2>
   <div class="meta" id="pMeta"></div>
   <div class="prose" id="pProse"></div>
-  <div class="foot"><span data-t="foot.a">Celestial point-sampling</span> · <span id="pStars">39,000</span> <span data-t="foot.b">stars</span></div>
-  <button class="linkish" data-share data-t="share">✦ &nbsp;Share the observatory</button>
+  <div class="foot"><span data-t="foot.a">Amostragem celeste</span> · <span id="pStars">39,000</span> <span data-t="foot.b">estrelas</span></div>
+  <button class="linkish" data-share data-t="share">✦ &nbsp;Compartilhar o observatório</button>
 </aside>
 
 <p id="synth"></p>
@@ -799,72 +789,69 @@
 
 <button id="redeal">↻ &nbsp;Ask again</button>
 <button id="offerBtn">✦ &nbsp;Leave an offering</button>
-<span id="hint" class="label" style="opacity:0" data-t="hint">Touch the figure — the stars remember</span>
+<span id="hint" class="label" style="opacity:0" data-t="hint">Toque na figura — as estrelas se lembram</span>
 
 <div id="offer">
   <div class="offer-box">
     <button class="offer-close" id="offerClose" aria-label="Close">✕</button>
-    <span class="label" data-t="offer.label">Keep the lamps lit</span>
-    <h3 data-t="offer.h">An offering</h3>
-    <p data-t="offer.p">The observatory runs on starlight and small kindnesses.
-       If the stars told you something true — or something usefully
-       untrue — you may leave a coin in the dark. The stars notice.</p>
-    <a class="deal-btn" id="offerLink" target="_blank" rel="noopener" data-t="offer.link">✦ &nbsp;Make an offering</a>
-    <span class="label" id="offerNote" style="display:none" data-t="offer.note">The offering bowl is still being carved — soon.</span>
+    <span class="label" data-t="offer.label">Mantenha as lâmpadas acesas</span>
+    <h3 data-t="offer.h">Uma oferenda</h3>
+    <p data-t="offer.p">O observatório funciona com luz das estrelas e pequenas gentilezas. Se as estrelas disseram algo verdadeiro — ou algo útil, mesmo que não seja verdade — você pode deixar uma moeda no escuro. As estrelas reparam.</p>
+    <a class="deal-btn" id="offerLink" target="_blank" rel="noopener" data-t="offer.link">✦ &nbsp;Fazer uma oferenda</a>
+    <span class="label" id="offerNote" style="display:none" data-t="offer.note">A tigela de oferendas ainda está sendo esculpida — em breve.</span>
   </div>
 </div>
 
 <div id="unlock" role="dialog" aria-modal="true" aria-labelledby="unlockTitle">
   <div class="offer-box">
     <button class="offer-close" id="unlockClose" aria-label="Close">✕</button>
-    <span class="label" data-t="unlock.label">Your tattoo flash</span>
-    <h3 id="unlockTitle" data-t="unlock.h">Your designs, yours to wear</h3>
+    <span class="label" data-t="unlock.label">A sua folha de flash</span>
+    <h3 id="unlockTitle" data-t="unlock.h">Os seus desenhos, para usar na pele</h3>
     <span class="for" id="unlockFor"></span>
     <ul class="gets">
-      <li><i>✶</i><span data-t="get.wheel"><b>Your natal wheel</b> — the whole sky of your birth, as one piece</span></li>
-      <li><i>◈</i><span data-t="get.maya"><b>Your Maya signs</b> — your day sign, your tone, your trecena and your cross: four designs on a sheet of their own</span></li>
-      <li><i>☉</i><span data-t="get.sun"><b>☉ beside your Sun sign</b> — small, for a wrist or an ankle</span></li>
-      <li id="getRising"><i>↑</i><span data-t="get.rising"><b>↑ beside your Rising sign</b> — how you arrive, worn</span></li>
-      <li id="getSky"><i>☉</i><span data-t="get.sky"><b>Both in one line</b> — ☉ and ↑ with their signs, side by side</span></li>
-      <li><i>⁂</i><span data-t="get.nums"><b>Your numbers as seals, in a row</b> — Life Path, Expression, Soul, Persona, as drawn in your reading</span></li>
-      <li><i>↓</i><span data-t="get.files"><b>Two print-ready flash sheets</b> with them all, and each design as vector SVG and 4000 px PNG for your tattoo artist</span></li>
+      <li><i>✶</i><span data-t="get.wheel"><b>A sua roda natal</b> — o céu inteiro do seu nascimento, numa só peça</span></li>
+      <li><i>◈</i><span data-t="get.maya"><b>Os seus signos maias</b> — o seu nawal, o seu tom, a sua trecena e a sua cruz: quatro desenhos numa folha só deles</span></li>
+      <li><i>☉</i><span data-t="get.sun"><b>☉ ao lado do seu signo solar</b> — pequena, para o pulso ou o tornozelo</span></li>
+      <li id="getRising"><i>↑</i><span data-t="get.rising"><b>↑ ao lado do seu ascendente</b> — o jeito como você chega, na pele</span></li>
+      <li id="getSky"><i>☉</i><span data-t="get.sky"><b>Os dois numa linha</b> — ☉ e ↑ com os seus signos, lado a lado</span></li>
+      <li><i>⁂</i><span data-t="get.nums"><b>Os seus números em selos, numa linha</b> — Caminho, Expressão, Alma, Persona, como na sua leitura</span></li>
+      <li><i>↓</i><span data-t="get.files"><b>Duas folhas de flash prontas para imprimir</b> com todos eles, e cada desenho em SVG vetorial e PNG de 4000 px para o seu tatuador</span></li>
     </ul>
-    <div class="price"><b id="unlockPrice">€5</b><span data-t="price.note">One payment<br>yours for good</span></div>
-    <button class="deal-btn gold" id="unlockGo" data-t="unlockGo">↓ &nbsp;Get my tattoo files</button>
+    <div class="price"><b id="unlockPrice">€5</b><span data-t="price.note">Um pagamento só<br>seus para sempre</span></div>
+    <button class="deal-btn gold" id="unlockGo" data-t="unlockGo">↓ &nbsp;Quero os meus arquivos</button>
     <span id="unlockNote"></span>
-    <span class="trust" data-t="trust">Secure checkout by Stripe · card · Apple Pay · Google Pay · MB WAY<br>
-      Your birth details and your four numbers travel with the payment so your link can reopen the sheet — your name never does · <a href="/terms.html" target="_blank">Terms</a></span>
+    <span class="trust" data-t="trust">Pagamento seguro pela Stripe · cartão · Apple Pay · Google Pay<br>Os dados do seu nascimento e os seus quatro números vão junto com o pagamento, para que o seu link possa reabrir a folha — o seu nome nunca vai · <a href="/termos.html" target="_blank">Termos</a></span>
   </div>
 </div>
 
 <div id="stencil" role="dialog" aria-modal="true" aria-labelledby="stTitle">
   <div class="offer-box">
     <button class="offer-close" id="stClose" aria-label="Close">✕</button>
-    <span class="label" data-t="st.label">Tattoo-ready</span>
+    <span class="label" data-t="st.label">Pronto para tatuagem</span>
     <h3 id="stTitle"></h3>
     <div class="paper" id="stPaper"></div>
     <p class="st-note" id="stNote"></p>
     <div class="st-btns">
-      <button class="deal-btn" id="stSvg" data-t="st.svg">↓ &nbsp;SVG · vector</button>
+      <button class="deal-btn" id="stSvg" data-t="st.svg">↓ &nbsp;SVG · vetorial</button>
       <button class="deal-btn" id="stPng" data-t="st.png">↓ &nbsp;PNG · 4000 px</button>
-      <button class="deal-btn gold" id="stBuy" data-unlock hidden data-t="st.buy">↓ &nbsp;Get my tattoo files</button>
+      <button class="deal-btn gold" id="stBuy" data-unlock hidden data-t="st.buy">↓ &nbsp;Quero os meus arquivos</button>
     </div>
-    <span class="trust" data-t="st.fine">Black line art on a transparent background. Your artist may adjust line weights for your skin and the size you choose.</span>
+    <span class="trust" data-t="st.fine">Traço preto em fundo transparente. O seu tatuador pode ajustar a espessura das linhas para a sua pele e o tamanho escolhido.</span>
   </div>
 </div>
 
 <div id="examples" role="dialog" aria-modal="true" aria-labelledby="exTitle">
   <div class="offer-box ex-box">
     <button class="offer-close" id="exClose" aria-label="Close">✕</button>
-    <span class="label" data-t="ex.label">The tattoo flash</span>
-    <h3 id="exTitle" data-t="ex.h">Your readings, worn</h3>
+    <span class="label" data-t="ex.label">A folha de flash</span>
+    <h3 id="exTitle" data-t="ex.h">As suas leituras, na pele</h3>
     <div class="ex-grid" id="exGrid">
-      <figure class="ex-sheet"><img src="media/examples/flash-sheet-example.jpg?v=34" alt="An example of the STAROT tattoo flash sheets" data-ta="ex.alt" loading="lazy">
-        <img id="exImg1" src="media/examples/flash-sheet-example-maya.jpg?v=34" alt="Example tattoo flash sheet based on a Maya day sign" data-ta="ex.alt2" loading="lazy">
-        <figcaption data-t="ex.sheet">Example flash sheets: nine designs from one birth chart and one name, ready to print.</figcaption></figure>
+      <figure class="ex-sheet"><img src="media/examples/flash-sheet-example.jpg?v=34" alt="Um exemplo das folhas de flash STAROT" data-ta="ex.alt" loading="lazy">
+        <img id="exImg1" src="media/examples/flash-sheet-example-maya.jpg?v=34" alt="Exemplo de folha de flash de tatuagem baseada num signo maia" data-ta="ex.alt2" loading="lazy">
+        <figcaption data-t="ex.sheet">Exemplos de folhas de flash: nove desenhos de um mapa e um nome, prontos para imprimir.</figcaption></figure>
       <div class="ex-photos" id="exPhotos"></div>
     </div>
-    <button class="deal-btn gold" id="exGo" data-t="ex.go">✒ &nbsp;Draw mine</button>
+    <button class="deal-btn gold" id="exGo" data-t="ex.go">✒ &nbsp;Desenhar a minha</button>
   </div>
 </div>
 

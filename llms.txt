@@ -40,3 +40,25 @@ All readings are free. The tattoo flash files are free until 15 January 2027. Re
 ## Optional
 
 - [Sitemap](https://starot.one/sitemap.xml)
+
+## Português
+
+STAROT · Tarot, Mapa Astral, Numerologia e Flash de Tatuagem Grátis
+
+Tarot, mapa astral, numerologia e signo maia grátis. Transforme a sua leitura em nove desenhos de flash de tatuagem prontos a imprimir (SVG, PNG).
+
+- [STAROT (Português)](https://starot.one/pt/)
+- [Termos e privacidade](https://starot.one/termos.html)
+
+### FAQ
+
+- Posso tirar tarot grátis online aqui? Sim. O STAROT tira três cartas dos 22 arcanos maiores (passado, presente e futuro) e lê-as para você, de graça e sem cadastro.
+- O que é o mapa astral? É o céu como estava quando e onde você nasceu, com os planetas, as casas e o seu ascendente, calculado a partir da data, hora e local de nascimento.
+- Como funciona a leitura de numerologia? Ela lê os números escondidos no seu nome e na sua data de nascimento, como o caminho de vida, e explica o que cada um significa.
+- O que é o meu signo maia? Na contagem sagrada maia de 260 dias, cada dia tem um signo e um tom. O STAROT encontra o seu a partir da data de nascimento, com a sua cruz.
+- O que é um gerador de flash de tatuagem? Flash de tatuagem é uma folha de desenhos prontos a tatuar. O STAROT transforma as suas leituras (a roda, o Sol e o ascendente, os números e os signos maias) em nove desenhos originais em duas folhas de flash.
+- É grátis? Sim. Todas as leituras são grátis, e os arquivos de flash de tatuagem são grátis até 15 de janeiro de 2027.
+- O meu tatuador pode usar os arquivos? Sim. Baixe a folha de flash pronta a imprimir, desenhos avulsos em SVG ou PNG, ou tudo num ZIP, e leve ao seu tatuador.
+- Os meus dados de nascimento ficam guardados? Não. O seu nome e os seus dados de nascimento são processados no seu navegador; as leituras não enviam nada a nenhum servidor, e os locais vêm de uma lista dentro da página. Só uma compra paga enviaria os dados de nascimento ao serviço de pagamento; veja a página de termos e privacidade.
+- Preciso de conta ou de app? Não. O STAROT funciona em qualquer navegador, no celular ou no computador, sem conta e sem instalar nada.
+- O STAROT está em português? Sim. O site inteiro está em inglês e em português do Brasil, em starot.one/pt/.
